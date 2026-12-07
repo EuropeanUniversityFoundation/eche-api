@@ -38,7 +38,8 @@ SECRET_KEY = ''
 # DATA_FILENAME = 'accredited-HEIs-Erasmus-2021-2027_08042026.xlsx'
 # DATA_FILENAME = 'accredited-HEIs-Erasmus-2021-2027_26052026.xlsx'
 # DATA_FILENAME = 'accredited-HEIs-Erasmus-2021-2027_17082026_1.xlsx'
-DATA_FILENAME = 'List of Accredited HEIs within the Erasmus+ Programme 2021-2027 -24092026_0.xlsx'
+# DATA_FILENAME = 'List of Accredited HEIs within the Erasmus+ Programme 2021-2027 -24092026_0.xlsx'
+DATA_FILENAME = 'List of Accredited HEIs within the Erasmus+ Programme 2021-2027 -24112026.xlsx'
 
 # Type of data contained in the 'Country' column.
 # Override base settings depending on individual DATA_FILENAME issues.
@@ -48,13 +49,13 @@ ECHE_COUNTRY_FIELD_TYPE = 'countryCode'
 # ECHE list headers and corresponding API keys.
 # Override base settings depending on individual DATA_FILENAME issues.
 ECHE_HEADERS_MAP = {
-    'Proposal Number': 'proposalNumber',
+    # 'Proposal Number': 'proposalNumber',
     # 'Proposal ID': 'proposalNumber',
-    # 'Proposal number': 'proposalNumber',
+    'Proposal number': 'proposalNumber',
     # 'Erasmus Refcode': 'proposalNumber',
     # 'Proposal Reference': 'proposalNumber',
-    # 'Erasmus Code': 'erasmusCode',
-    'Erasmus code': 'erasmusCode',
+    'Erasmus Code': 'erasmusCode',
+    # 'Erasmus code': 'erasmusCode',
     # 'Eramus Code': 'erasmusCode',
     # 'Erasms Code': 'erasmusCode',
     # None: 'erasmusCode',
